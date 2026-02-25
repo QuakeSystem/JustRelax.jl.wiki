@@ -14,13 +14,13 @@ Hi there! This document is guide to help you install JustRelax. You'll download 
     * If you’re aiming to develop also a lot in Python, check out the recommended extensions in chapter 5: Advanced Visual Code Extensions
 
 ## Getting started with Julia
-1.	Install Julia https://julialang.org/install/
-1.      Open Visual Studio Code.
-1.	Go to Extensions (shortcut is in the left bar).
-1.	Search for the ‘Julia’ extension by julialang and press install.
-1.	Get comfortable with Julia in a terminal  
-    1.	Open a terminal (the application, or the one embedded in VSC. Both are fine.)  
-        * The shortcut to the terminal in VSC is Ctrl+` or Cmd + `    
+1.	Install Julia https://julialang.org/install/.  
+1.      Open Visual Studio Code.   
+1.	Go to Extensions (shortcut is in the left bar).  
+1.	Search for the ‘Julia’ extension by julialang and press install.  
+1.	Get comfortable with Julia in a terminal    
+    1.	Open a terminal (the application, or the one embedded in VSC. Both are fine.)   
+        * The shortcut to the terminal in VSC is Ctrl+` or Cmd + `     
     1.	Run the command ‘julia’ to open the Julia [REPL](https://docs.julialang.org/en/v1/stdlib/REPL/).    
         *	Or, in VSC: Open the Command Palette (Cmd+Shift+P) in Visual Studio Code and select ‘Julia: Start REPL’.     
     1.	REPLs are interactive terminals. You can type ‘1+1’ and it returns ‘2’. Follow this guide to run basic commands and get a general feeling for the language: https://unimainzgeo.github.io/JuliaIntro/Basic_Operations/.   
