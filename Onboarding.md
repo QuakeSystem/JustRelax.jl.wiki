@@ -56,27 +56,29 @@ a.	If you’re aiming to develop also a lot in Python, check out the recommended
     1.	Read the documentation here: 
         * https://ptsolvers.github.io/JustRelax.jl/dev/man/installation and all other pages you can navigate to in the left navigation bar.
         This site combines all the README.md files found in the codebase. You can find these also in JustRelax.jl/docs/src/man. (Short for ‘manual’. It is quite hidden..)
-1. Activate JustRelax
+1. Activate JustRelax  
 Activating JustRelax means that we activate the [environment](https://pkgdocs.julialang.org/v1/environments/) of JustRelax. This means that that we load all the necessary dependencies to run JustRelax. The dependencies that make up the environment are listed in [Project.toml](https://pkgdocs.julialang.org/v1/toml-files/#Project.toml).
     1. Open a Julia (REPL) terminal (see above).
     1. Activate the package
     1. Run in the Julia REPL terminal these commands: 
-        1. using Pkg
-        1. Pkg.instantiate()
-        1. Pkg.activate(“.”)
+        * using Pkg
+        * Pkg.instantiate()
+        * Pkg.activate(“.”)
     1. Alternatively: run in the Julia REPL these commands:
-        1. ] 		(this switches you to the package manager)
-        1. activate .	(The dot is part of the command.)
+        * ] 		(this switches you to the package manager)
+        * activate .	(The dot is part of the command.)
         * This makes Julia look, in the current directory (.), for a Project.toml file with a list of the necessary dependencies, installs them and activates the environment.
-1. Run the Subduction2D.jl miniapp
-The Subduction2D.jl miniapp is a simple 2D subduction model. It has a main script, and two input files (setup and rheology). This folder also contains MPI versions and others.
-    1.	In VSC: Open the file miniapps\subduction\2D\Subduction2D.jl
-        1.	Documentation is found here: https://ptsolvers.github.io/JustRelax.jl/dev/man/subduction2D/setup
-https://ptsolvers.github.io/JustRelax.jl/dev/man/subduction2D/rheology
-https://ptsolvers.github.io/JustRelax.jl/dev/man/subduction2D/subduction2D 
-    1.	Run the script by clicking the Run triangle in the top right.
-11. Find the resulting figures every 10 timestamps under (root\)Subduction2D_APT
-Visual Studio Code Shortcuts
+1. Run the Subduction2D.jl miniapp  
+The Subduction2D.jl miniapp is a simple 2D subduction model. It has a main script, and two input files (setup and rheology). This folder also contains MPI versions and others.  
+    1.	In VSC: Open the file miniapps\subduction\2D\Subduction2D.jl. 
+        1.	Documentation is found here: https://ptsolvers.github.io/JustRelax.jl/dev/man/subduction2D/setup.  
+https://ptsolvers.github.io/JustRelax.jl/dev/man/subduction2D/rheology.  
+https://ptsolvers.github.io/JustRelax.jl/dev/man/subduction2D/subduction2D    
+    1.	Run the script by clicking the Run triangle in the top right.   
+11. Find the resulting figures every 10 timestamps under (root/)Subduction2D_APT.   
+
+
+### Visual Studio Code Shortcuts
 Open terminal: Ctrl+` / Cmd + `
 Open explorer: Ctrl+E / Cmd + E
 Toggle left window: Ctrl+b / Cmd + b
