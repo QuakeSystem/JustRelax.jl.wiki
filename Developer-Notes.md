@@ -1,4 +1,3 @@
-# Developer notes
 Please add any useful workflow-related information here.
 
 # Improving your Visual Studio Code
@@ -137,3 +136,18 @@ Python has a community-agreed standard style called [PEP8](https://peps.python.o
    3. Type hinting: PEP484
    4. Boy/Girl Scout rule
    5. SOLID principles
+
+# Software to use
+* Terminals
+    * Mac's integrated terminal
+    * Git bash terminal (has a nice layout that tracks your environment and git branch.
+* Integrated Development Environments
+    * Vim (simple, lightweight, good for editing simple scripts on remote cluster)
+    * Visual Studio Code
+    * Spyder (good for checking variables_
+    * Jupyter Notebooks
+* Document transfer software
+    * Filezilla
+    * Moba XTerm
+* Visualization
+    * Paraview
