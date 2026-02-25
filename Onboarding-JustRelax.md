@@ -1,43 +1,85 @@
 # Onboarding to JustRelax
 
-V1: 5 nov 2025 Bert van Amerongen  
-V2: 25 feb 2026 Bert van Amerongen
+**V1:** 5 Nov 2025 — Bert van Amerongen  
+**V2:** 25 Feb 2026 — Bert van Amerongen  
 
-Hi there! This document is guide to help you install JustRelax. You'll download Visual Studio Code, clone the JustRelax code and run your first mini-application. If you have any questions or feedback, find me at a.j.vanamerongen@uu.nl
+Hi there! This document is a guide to help you install and get started with JustRelax. You will install Visual Studio Code, clone the JustRelax codebase, and run your first mini-application.
 
-## First things first
-0.	Install Microsoft Teams on your current device to communicate with the team. We can support you at any step.
-1.	Obtain a laptop from Utrecht University
-    * This is done via the Secretariaat and GEO-ICT. There's a form how to order, just ask someone in the group.
-2.	First start-up: log into Utrecht University wi-fi and accept all softwares that will be installed by the UU IT department. This is done through the app ‘UU apps & services’.
-3.	Install Visual Studio Code
-    * If you’re aiming to develop also a lot in Python, check out the recommended extensions in chapter 5: Advanced Visual Code Extensions
+If you have any questions or feedback, feel free to contact me at:  
+a.j.vanamerongen@uu.nl
 
-## Getting started with Julia
-1.	Install Julia https://julialang.org/install/.  
-1.      Open Visual Studio Code.   
-1.	Go to Extensions (shortcut is in the left bar).  
-1.	Search for the ‘Julia’ extension by julialang and press install.  
-1.	Get comfortable with Julia in a terminal    
-    1.	Open a terminal (the application, or the one embedded in VSC. Both are fine.)   
-        * The shortcut to the terminal in VSC is Ctrl+` or Cmd + `     
-    1.	Run the command ‘julia’ to open the Julia [REPL](https://docs.julialang.org/en/v1/stdlib/REPL/).    
-        *	Or, in VSC: Open the Command Palette (Cmd+Shift+P) in Visual Studio Code and select ‘Julia: Start REPL’.     
-    1.	REPLs are interactive terminals. You can type ‘1+1’ and it returns ‘2’. Follow this guide to run basic commands and get a general feeling for the language: https://unimainzgeo.github.io/JuliaIntro/Basic_Operations/.   
-    1.	Type ; (a semicolon) to open [shell mode](https://docs.julialang.org/en/v1/stdlib/REPL/#man-shell-mode).    
-        *	With this you can use familiar terminal commands like pwd, cd, ls.  
-    1.	Type ] (closing square bracket) to open the [package manager.](https://docs.julialang.org/en/v1/stdlib/REPL/#Pkg-mode)    
-    1.	Type ? (question mark) to open the [help](https://docs.julialang.org/en/v1/stdlib/REPL/#Help-mode) mode
-    1.	Backspace brings you out of any of these mode back to the default julia mode.
-1.	Download our JustRelax.jl repository fork
-    1.	Go to our JustRelax fork within QuakeSystem https://github.com/QuakeSystem/JustRelax.jl
-    1.	Click the green button ‘Code’
-    1.	Under the ‘local’ tab, under ‘HTTPS’, copy the web URL.
-    <img width="922" height="443" alt="image" src="https://github.com/user-attachments/assets/2057a95f-df7b-44f0-a211-0b7251c5c816" />
+---
 
+## 1. First things first
+
+1. Install Microsoft Teams on your device to communicate with the team.  
+   We can support you at any step.
+
+2. Obtain a laptop from Utrecht University.
+   - This is done via the Secretariaat and GEO-ICT.
+   - There is a form to order one; ask someone in the group.
+
+3. First start-up:
+   - Log into the Utrecht University Wi-Fi.
+   - Accept all software installations from the UU IT department.
+   - This is handled through the **“UU apps & services”** app.
+
+4. Install Visual Studio Code.
+   - If you plan to work extensively in Python, see **Chapter 5: Advanced Visual Studio Code Extensions**.
+
+---
+
+## 2. Getting started with Julia
+
+1. Install Julia:  
+   https://julialang.org/install/
+
+2. Open Visual Studio Code.
+
+3. Go to **Extensions** (icon in the left sidebar).
+
+4. Search for the **Julia** extension by *julialang* and install it.
+
+5. Get comfortable with Julia in a terminal.
+   1. Open a terminal (standalone or embedded in VSC).
+      - Shortcut in VSC: `Ctrl + \`` or `Cmd + \``
+   2. Start Julia by typing:
+      ```bash
+      julia
+      ```
+      - Or in VSC: open the Command Palette (`Cmd + Shift + P`) and select  
+        **Julia: Start REPL**
+   3. The Julia REPL is interactive. Try:
+      ```julia
+      1 + 1
+      ```
+   4. Follow this introduction for basic operations:  
+      https://unimainzgeo.github.io/JuliaIntro/Basic_Operations/
+   5. Enter different REPL modes:
+      - `;` → shell mode (use `pwd`, `cd`, `ls`)
+      - `]` → package manager
+      - `?` → help mode
+   6. Press **Backspace** to return to normal Julia mode.
+
+---
+
+## 3. Download the JustRelax.jl repository
+
+1. Go to the JustRelax fork within QuakeSystem:  
+   https://github.com/QuakeSystem/JustRelax.jl
+
+2. Click the green **Code** button.
+
+3. Under **Local → HTTPS**, copy the repository URL.
+
+4. Open a terminal and navigate to the directory where you want to place JustRelax.
+
+5. Clone the repository:
     1.	In a terminal, navigate to the folder where you want JustRelax.
-    1.	Run ‘git clone https://github.com/QuakeSystem/JustRelax.jl’
-    1.	The directory should now be cloned to your device.
+    2. Run:  
+   ```bash
+   git clone https://github.com/QuakeSystem/JustRelax.jl  
+
 1. Open the folder JustRelax.jl in visual studio code.
     * File > Open Folder > select your JustRelax folder.
 
