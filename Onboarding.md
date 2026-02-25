@@ -35,12 +35,16 @@ a.	If you’re aiming to develop also a lot in Python, check out the recommended
     1.	Go to our JustRelax fork within QuakeSystem https://github.com/QuakeSystem/JustRelax.jl
     1.	Click the green button ‘Code’
     1.	Under the ‘local’ tab, under ‘HTTPS’, copy the web URL.
+    <img width="922" height="443" alt="image" src="https://github.com/user-attachments/assets/2057a95f-df7b-44f0-a211-0b7251c5c816" />
+
     1.	In a terminal, navigate to the folder where you want JustRelax.
     1.	Run ‘git clone https://github.com/QuakeSystem/JustRelax.jl’
     1.	The directory should now be cloned to your device.
 1. Open the folder JustRelax.jl in visual studio code.
     * File > Open Folder > select your JustRelax folder.
-1. Get familiar with JustRelax.jl
+
+1. Get familiar with JustRelax.jl.  
+    <img width="467" height="585" alt="image" src="https://github.com/user-attachments/assets/4bffadbd-495b-4d06-92fe-9670bd47a2b0" />
     1.	Quick overview:
         * Src/: The source code (all the bits and pieces that make up the JustRelax package).
         * Miniapps/: Working demonstrations of the code.
@@ -57,9 +61,9 @@ Activating JustRelax means that we activate the [environment](https://pkgdocs.ju
     1. Open a Julia (REPL) terminal (see above).
     1. Activate the package
     1. Run in the Julia REPL terminal these commands: 
-    1. using Pkg
-    1. Pkg.instantiate()
-    1. Pkg.activate(“.”)
+        1. using Pkg
+        1. Pkg.instantiate()
+        1. Pkg.activate(“.”)
     1. Alternatively: run in the Julia REPL these commands:
         1. ] 		(this switches you to the package manager)
         1. activate .	(The dot is part of the command.)
