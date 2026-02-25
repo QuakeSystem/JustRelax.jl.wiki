@@ -1,4 +1,4 @@
-#Onboarding to JustRelax
+# Onboarding to JustRelax
 
 V1: 5nov2025 Bert van Amerongen  
 V2: 25feb2026 Bert van Amerongen
@@ -7,7 +7,7 @@ Hi there! This document is a quick onboarding guide that is expanding in the com
 
 For the rest, this document has Developer Notes. These notes are on how to install and run MATLAB within VSC, and how to set up auto-formatters within VSC. You’re free to ignore these, these I have written as I installed the software myself, and I will refine these as we need them as a team. Finally, I’ve saved the old developers notes from my previous company at the bottom. It has some useful resources and extension for Python development using VSC. I’ll keep them there for people who are curious, and will refine them later once the project aims are more refined.
 
-##First things first
+## First things first
 0.	Install Microsoft Teams on your current device to communicate with the team. We can support you at any step.
 1.	Obtain a laptop from Utrecht University
 a.	Is done via the Secretariat and GEO-ICT. There s a form how to order, just ask someone in the group.
@@ -15,7 +15,7 @@ a.	Is done via the Secretariat and GEO-ICT. There s a form how to order, just as
 3.	Install Visual Studio Code
 a.	If you’re aiming to develop also a lot in Python, check out the recommended extensions in chapter 5: Advanced Visual Code Extensions
 
-##Getting started with Julia
+## Getting started with Julia
 1.	Install Julia https://julialang.org/install/
 2.	Open Visual Studio Code.
 3.	Go to Extensions (shortcut is in the left bar).
