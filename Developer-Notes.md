@@ -113,7 +113,7 @@ Python has a community-agreed standard style called [PEP8](https://peps.python.o
       }
       ```
 
-### Advanced Visual Studio Code extensions  
+## Advanced Visual Studio Code extensions  
    Install Visual Studio Code as your IDE.
 
    Recommended extensions:
