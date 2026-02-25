@@ -1,4 +1,8 @@
-1. MATLAB  
+# Developer notes
+Please add any useful workflow-related information here.
+
+# Improving your Visual Studio Code
+## Matlab in VSC  
    Add your project to the MATLAB PATH so VSC can run without changing the working directory. Otherwise, it will give you a warning pop-up and ask you to change the working directory every time.
 
    - In a VSC MATLAB terminal, run these three commands:
@@ -6,10 +10,10 @@
      2. `addpath(genpath(rootFolder))`
      3. `savepath` (to make it permanent)
 
-2. (Auto-)formatters  
+## (Auto-)formatters  
    When collaborating on code, it can be convenient to agree on and enforce a certain default layout of the code. Some examples are the number of spaces used for indentation, whether to write equations as `y=ax+b` or `y = a * x + b`, and whether or not to split long lines of code over multiple lines.
 
-   Python has a community-agreed standard style called [PEP8](https://peps.python.org/pep-0008/). Standards also exist for C, MATLAB, and Julia, although it is unclear whether these are universally adopted. Using a standard improves readability and collaboration.
+Python has a community-agreed standard style called [PEP8](https://peps.python.org/pep-0008/). Standards also exist for C, MATLAB, and Julia, although it is unclear whether these are universally adopted. Using a standard improves readability and collaboration.
 
    Formatters are extensions for Visual Studio Code that format your code when pressing:
    - macOS: `Option + Shift + F`
@@ -19,7 +23,7 @@
 
    Below is a step-by-step walkthrough for setting up auto-formatters for Julia, C, MATLAB, and Python.
 
-   1. Julia (Runic)
+### Julia (Runic)
       1. Runic repository: https://github.com/fredrikekre/Runic.jl
       2. JustRelax uses Runic for formatting. It is strict and enforces a consistent layout across all files.
       3. ChatGPT prompt used:
@@ -67,7 +71,7 @@
                }
                ```
 
-3. Auto-formatter for MATLAB  
+### Auto-formatter for MATLAB  
    There is a convenient formatter available for MATLAB.
 
    1. Install MATLAB, Visual Studio Code, and the MATLAB extension by MathWorks.
@@ -87,7 +91,7 @@
       }
       ```
 
-4. Auto-formatter for C  
+### Auto-formatter for C  
    LLVM/Clang-Format is a commonly used auto-formatter for C.
 
    1. Install LLVM:
@@ -109,7 +113,7 @@
       }
       ```
 
-5. Advanced Visual Studio Code extensions  
+### Advanced Visual Studio Code extensions  
    Install Visual Studio Code as your IDE.
 
    Recommended extensions:
