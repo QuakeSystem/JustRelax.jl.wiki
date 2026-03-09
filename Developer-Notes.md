@@ -151,3 +151,15 @@ Python has a community-agreed standard style called [PEP8](https://peps.python.o
     * Moba XTerm
 * Visualization
     * Paraview
+
+# Common mistakes
+## Running Julia on Eejit
+### CUDA.jl could not find an appropriate CUDA runtime to use.
+When using CUDA on an interactive (GPU) node, Bert got this error (9 march 2026).
+If it complains about a CUDA version, it means that the cluster interpreted and precompiled CUDA on the login node. In that case, it precompiled without knowing what GPU's we use.
+This means that you need to provide info to julia what CUDA to expect.
+
+In a Julia REPL session (while on an eejit interactive gpu node):
+   ```
+      using CUDA
+      CUDA.set_runtime_version!(v"12.5")
