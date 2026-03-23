@@ -1,4 +1,5 @@
-Please add any useful workflow-related information here.
+Welcome to DevNotes. Here you can place any tips & tricks that could be useful for your colleagues.
+At the bottom of this page is a list of common mistakes and how to resolve them. Please add any you've found yourself.
 
 # Debugging Julia using Infiltrator
 Debugging is often done with Visual Studio Code's built-in debugger. However, it does not support the latest Julia syntax and fails.
@@ -16,6 +17,22 @@ Use '?' for a quick overview of options.
 <img width="822" height="438" alt="image" src="https://github.com/user-attachments/assets/001e336e-e327-48ba-83c3-e969e8f6b9ee" />
 
 Happy debugging!
+
+
+# Software to use
+* Terminals
+    * Mac's integrated terminal
+    * Windows: Git bash terminal (has a nice layout that tracks your environment and current git branch)
+* Integrated Development Environments
+    * Vim (simple, lightweight, good for editing simple scripts on remote cluster)
+    * Visual Studio Code
+    * Spyder (good for checking variables_
+    * Jupyter Notebooks
+* Document transfer software
+    * Filezilla
+    * Moba XTerm
+* Visualization
+    * Paraview
 
 
 # Improving your Visual Studio Code
@@ -154,21 +171,6 @@ Python has a community-agreed standard style called [PEP8](https://peps.python.o
    3. Type hinting: PEP484
    4. Boy/Girl Scout rule
    5. SOLID principles
-
-# Software to use
-* Terminals
-    * Mac's integrated terminal
-    * Windows: Git bash terminal (has a nice layout that tracks your environment and current git branch)
-* Integrated Development Environments
-    * Vim (simple, lightweight, good for editing simple scripts on remote cluster)
-    * Visual Studio Code
-    * Spyder (good for checking variables_
-    * Jupyter Notebooks
-* Document transfer software
-    * Filezilla
-    * Moba XTerm
-* Visualization
-    * Paraview
 
 # Common mistakes
 ## Running Julia on Eejit
