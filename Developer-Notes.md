@@ -1,5 +1,23 @@
 Please add any useful workflow-related information here.
 
+# Debugging Julia using Infiltrator
+Debugging is often done with Visual Studio Code's built-in debugger. However, it does not support the latest Julia syntax and fails.
+A useful package to debug is [Infiltrator.jl](https://github.com/JuliaDebug/Infiltrator.jl).
+
+1. Add the package to your current project (in julia package manager: add Infiltrator)
+1. Add to the top of your script ```using Infiltrator```
+1. Then add @infiltrate anywhere in your script.
+1. Run your script from a non-VSC terminal with 'julia --project /path/to/script.jl'
+
+You then have an active REPL session with the local variables.
+Type a variable to investigate it, or run @locals for an immediate glance at your local variables.
+Use '?' for a quick overview of options.
+
+<img width="822" height="438" alt="image" src="https://github.com/user-attachments/assets/001e336e-e327-48ba-83c3-e969e8f6b9ee" />
+
+Happy debugging!
+
+
 # Improving your Visual Studio Code
 ## Matlab in VSC  
    Add your project to the MATLAB PATH so VSC can run without changing the working directory. Otherwise, it will give you a warning pop-up and ask you to change the working directory every time.
