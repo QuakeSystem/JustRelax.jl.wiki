@@ -173,6 +173,16 @@ Python has a community-agreed standard style called [PEP8](https://peps.python.o
    5. SOLID principles
 
 # Common mistakes
+## Wrong version of JustPIC
+JustPIC was updated early 2026 from version 0.5.9 to version 0.6.x. This breaks compatibility with numerous functions in JustRelax. Below is a common error when this happens.
+<img width="1368" height="163" alt="image" src="https://github.com/user-attachments/assets/67fcc839-ea87-472c-ba79-84f613a2aede" />
+You can up/downgrade your version of JustPIC easily in the julia package manager by using 'add JustPIC@0.6.3' to upgrade or 'add JustPIC@0.5.9' to downgrade.
+
+The JustPIC error can cause CUDA to not be correctly pre-compiled. I observed three errors May 20 2026, of which the top one is:
+<img width="763" height="160" alt="image" src="https://github.com/user-attachments/assets/2552f0f1-1dff-434f-8d9c-d3bebd919a57" />
+The ultimate cause was the JustPIC issue, listed last. Keep an eye out for the JustPIC issue, and always scroll to the bottom of your error list.
+
+
 ## Running Julia on Eejit
 ### CUDA.jl could not find an appropriate CUDA runtime to use.
 When using CUDA on an interactive (GPU) node, Bert got this error (9 march 2026).
