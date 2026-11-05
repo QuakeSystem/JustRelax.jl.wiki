@@ -34,8 +34,25 @@ Happy debugging!
 * Visualization
     * Paraview
 
-
 # Improving your Visual Studio Code
+## Run in eejit
+Install Command Line Interface version of VSC
+
+in home directory of eejit:
+```curl -Lk 'https://code.visualstudio.com/sha/download?build=stable&os=cli-alpine-x64' -o vscode_cli.tar.gz
+tar -xf vscode_cli.tar.gz && rm vscode_cli.tar.gz```
+
+Log interactively onto a node
+```srun -p allq  --ntasks-per-node=48 --exclusive --pty bash```
+Then run in home
+```./code tunnel --name <NodeID> --accept-server-license-terms```
+(NodeID is e.g. node036)
+
+Your tunnel is now open. In VSC, bottom left corner click the blue button.
+'Connect To Tunnel'
+'Microsoft Account'
+Log in and then select your tunnel
+
 ## Matlab in VSC  
    Add your project to the MATLAB PATH so VSC can run without changing the working directory. Otherwise, it will give you a warning pop-up and ask you to change the working directory every time.
 
