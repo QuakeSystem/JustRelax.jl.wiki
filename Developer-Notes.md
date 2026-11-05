@@ -39,13 +39,18 @@ Happy debugging!
 Install Command Line Interface version of VSC
 
 in home directory of eejit:
-```curl -Lk 'https://code.visualstudio.com/sha/download?build=stable&os=cli-alpine-x64' -o vscode_cli.tar.gz
-tar -xf vscode_cli.tar.gz && rm vscode_cli.tar.gz```
-
+```
+curl -Lk 'https://code.visualstudio.com/sha/download?build=stable&os=cli-alpine-x64' -o vscode_cli.tar.gz
+tar -xf vscode_cli.tar.gz && rm vscode_cli.tar.gz
+```
 Log interactively onto a node
-```srun -p allq  --ntasks-per-node=48 --exclusive --pty bash```
+```
+srun -p allq  --ntasks-per-node=48 --exclusive --pty bash
+```
 Then run in home
-```./code tunnel --name <NodeID> --accept-server-license-terms```
+```
+./code tunnel --name <NodeID> --accept-server-license-terms
+```
 (NodeID is e.g. node036)
 
 Your tunnel is now open. In VSC, bottom left corner click the blue button.
